@@ -64,6 +64,11 @@ Funcionalidades:
 
 ---
 
+## 🛍 Página de Produtos
+Interface de vitrine de produtos para praticar layout, responsividade e apresentação visual com HTML, CSS e JavaScript.
+
+---
+
 ## 🛠 Tecnologias utilizadas
 - JavaScript
 - HTML
@@ -102,7 +107,7 @@ cd calculadora
 ou
 
 ```bash
-cd sliding-puzzle
+cd slide-puzzle
 ```
 
 ou
@@ -136,5 +141,5 @@ Próximos projetos:
 Cada projeto aqui representa uma etapa do meu aprendizado.
 
 ## 📫 Contato
-- LinkedIn: https://www.linkedin.com/in/jonathan-rodrigues-934225405/
+- LinkedIn: https://www.linkedin.com/in/jonaslep-rodrigues/
 - GitHub: https://github.com/jonaslep
